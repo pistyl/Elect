@@ -1,0 +1,65 @@
+/* Couleurs personnalisées - Modifiez ici pour changer les thèmes */
+:root {
+  --primary-color: #4f46e5; /* Indigo */
+  --primary-dark: #4338ca;
+  --primary-light: #818cf8;
+  --secondary-color: #10b981; /* Vert */
+  --secondary-dark: #059669;
+  --accent-color: #f59e0b; /* Orange */
+  --danger-color: #ef4444; /* Rouge */
+  --success-color: #10b981; /* Vert succès */
+}
+
+/* Classes personnalisées */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: white;
+}
+.btn-secondary:hover {
+  background-color: var(--secondary-dark);
+}
+
+.bg-primary {
+  background-color: var(--primary-color);
+}
+.text-primary {
+  color: var(--primary-color);
+}
+.border-primary {
+  border-color: var(--primary-color);
+}
+
+/* Animation pour les cartes */
+.card-hover {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Style pour les uploads */
+.dropzone {
+  border: 2px dashed var(--primary-color);
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+.dropzone:hover {
+  background: #f3f4f6;
+  border-color: var(--primary-dark);
+}
